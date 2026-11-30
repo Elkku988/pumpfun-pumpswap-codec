@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pumpfun-pumpswap-codec"
+version = "0.1.0"
+description = "Zero-dependency Python decoder for Pump.fun and PumpSwap instructions, Anchor CPI events, binary accounts (including Token-2022 TLV), and exact integer AMM quote math."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pumpfun_pumpswap_codec = ["idls/*.json"]
